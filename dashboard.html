@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+    <div class="page-center">
+        <div class="container">
+            <h1>Patient Dashboard</h1>
+
+            <div id="userData"></div>
+
+            <button onclick="sendOTP()">Give Consent</button>
+
+            <div id="otpSection" style="display:none;">
+                <input id="otp" placeholder="Enter OTP">
+                <button onclick="verifyOTP()">Verify OTP</button>
+            </div>
+
+            <div id="result"></div>
+        </div>
+    </div>
+    <div id="footer"></div>
+
+    <script src="layout.js"></script>
+    <script src="script.js"></script>
+</body>
+<div id="loader">
+    <div class="spinner"></div>
+    <p>Processing...</p>
+</div>
+
+</html>

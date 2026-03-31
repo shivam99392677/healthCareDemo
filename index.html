@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>UIID System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <div class="main">
+
+        <!-- NORMAL -->
+        <div class="container normal">
+            <h1>🧾 Normal Verification</h1>
+            <p>Standard insurance verification</p>
+
+            <input type="text" id="uiidNormal" placeholder="Enter UIID">
+
+            <button onclick="verifyNormal()">Verify</button>
+        </div>
+
+        <!-- EMERGENCY -->
+        <div class="container emergency">
+            <h1>🚑 Emergency Mode</h1>
+            <p style="color:#ff4d4d; font-size:14px;">
+                ⚡ Designed for life-saving situations
+            </p>
+            <p id="timer">⏱️ Emergency Mode Active</p>
+            <p>Instant verification for critical cases</p>
+
+            <input type="text" id="uiidEmergency" placeholder="Enter UIID / Mobile">
+
+            <button onclick="verifyEmergency()">Verify Instantly ⚡</button>
+        </div>
+
+    </div>
+
+    <div id="footer"></div>
+
+    <script src="layout.js"></script>
+    <script src="script.js"></script>
+
+</body>
+<div id="loader">
+    <div class="spinner"></div>
+    <p>Processing...</p>
+</div>
+
+</html>
