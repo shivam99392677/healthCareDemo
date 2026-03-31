@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UIID Demo - Vanilla JS</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header card neon">
+        <h1>Universal Insurance ID (UIID)</h1>
+        <p>Emergency-friendly insurance verification (HTML/CSS/JS)</p>
+      </header>
+
+      <section id="lookup-card" class="card neon">
+        <h2>1) Verify UIID / Mobile</h2>
+        <input id="identifier" value="UI123456" placeholder="UI123456 or 9876543210" />
+        <button id="verify-btn">Verify</button>
+        <p id="lookup-error" class="error hidden"></p>
+      </section>
+
+      <section id="dashboard" class="card neon hidden">
+        <h2>2) Dashboard</h2>
+        <p><strong>Name:</strong> <span id="patient-name">-</span></p>
+        <p><strong>UIID:</strong> <span id="patient-uiid">-</span></p>
+
+        <h3>Policies</h3>
+        <div id="policy-list"></div>
+
+        <div class="row gap">
+          <button id="send-otp-btn">Send OTP</button>
+          <button id="preauth-btn" disabled>Run Preauthorization</button>
+        </div>
+        <p id="dashboard-msg" class="success hidden"></p>
+      </section>
+
+      <section id="otp-card" class="card neon hidden">
+        <h2>3) Consent OTP</h2>
+        <p>Demo OTP is <strong>123456</strong></p>
+        <input id="otp-input" value="123456" maxlength="6" placeholder="Enter OTP" />
+        <button id="otp-verify-btn">Verify OTP</button>
+        <p id="otp-error" class="error hidden"></p>
+      </section>
+
+      <section id="result-card" class="card neon hidden">
+        <h2>4) Preauthorization Result</h2>
+        <p><strong>Status:</strong> <span id="preauth-status">-</span></p>
+        <p><strong>Amount:</strong> ₹<span id="preauth-amount">0</span></p>
+        <p><strong>Provider:</strong> <span id="preauth-provider">-</span></p>
+      </section>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
